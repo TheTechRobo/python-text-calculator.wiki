@@ -1,0 +1,1 @@
+Find a command you want to use on the [Command](thetechrobo.byethost8.com/yourls/wcid)

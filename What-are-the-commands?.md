@@ -34,7 +34,7 @@ Cube:
 
     {}
 
-Modulo: (find the remainder of two numbers after division)
+Modulo: (find the remainder after division)
 
     %
     mod
@@ -47,3 +47,11 @@ Area:
 Volume:
 
     vol
+
+Exponents:
+
+    ex
+
+Roots:
+
+    root

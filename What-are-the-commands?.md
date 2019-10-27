@@ -1,57 +1,72 @@
 Here are the commands:
 
-Multiplication: (pick one)
+<details open><summary>Multiplication (pick one)</summary>
 
     x
     *
 
-Division:
+</details>
+<details open><summary>
+Division
+</summary>
 
     /
     div
 
-Help:
+</details><details open><summary>
+Help</summary>
 
     ?
 
-Addition:
+</details><details open><summary>
+Addition</summary>
 
     +
     add
 
-Subtraction:
+</details><details open><summary>
+Subtraction</summary>
 
     -
     min
     sub
 
-Square:
+</details><details open><summary>
+Square</summary>
 
     []
     sq
 
-Cube:
+</details><details open><summary>
+Cube</summary>
 
     {}
 
-Modulo: (find the remainder after division)
+</details><details open><summary>
+Modulo (find the remainder after division)</summary>
 
     %
     mod
 
-Area:
+</details><details open><summary>
+Area</summary>
 
     ar
     #
 
-Volume:
+</details><details open><summary>
+Volume</summary>
 
     vol
 
-Exponents:
+</details><details open><summary>
+Exponents</summary>
 
     ex
 
-Roots:
+</details><details open><summary>
+Roots</summary>
 
     root
+
+</details>

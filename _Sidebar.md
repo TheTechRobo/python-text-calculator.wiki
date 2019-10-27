@@ -1,5 +1,6 @@
 # Palc Stuff
 ## Docmentation
 [What can it do?](http://thetechrobo.byethost8.com/yourls/wcid)
+[Commands list](https://github.com/TheTechRobo/python-text-calculator/wiki/What-can-it-do%3F)
 ## Announcements
 ## Other

@@ -4,6 +4,6 @@ Palc is suitable for:
 
 Basics — addition, subtraction, division, multiplication
 
-Mild work — square, cube
+Mild work — exponents 2 through 5, cube root & square root
 
 Work on figures — area, volume

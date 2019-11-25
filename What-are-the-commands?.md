@@ -70,3 +70,5 @@ Roots</summary>
     root
 
 </details>
+
+Obviously, there's more; see Releases page for infos :)

@@ -1,3 +1,7 @@
+**DISCLAIMER**: The area calculator is not 100% accurate.
+We provide NO WARRANTY for any mistakes made due to this software.
+Further info is in the LICENSE.md file.
+
 `area.py` is currently not too user-friendly.
 
 While I work on making it interactive (only on my local machine), here is the documentation.
@@ -12,4 +16,3 @@ NOTE: This area function is not 100% accurate, so don't get mad at us if it's wr
 Syntax: `righttri_area(<base_of_triangle>, <height_of_triangle>)`, replacing <base_of_triangle> and <height_of_triangle> with the appropriate measurements.
 
 ## Acute triangle
-(finish this)

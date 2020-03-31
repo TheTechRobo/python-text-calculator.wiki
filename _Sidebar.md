@@ -9,3 +9,4 @@
 ###### [0.4-omega released](https://github.com/TheTechRobo/python-text-calculator/wiki/0.4-omega-released!!)
 ###### [Updates, updates, updates](https://github.com/TheTechRobo/python-text-calculator/wiki/0.4-omega.3-&&-0.3.2-released!)
 ## Other
+[Changes in between stable versions](https://github.com/TheTechRobo/python-text-calculator/wiki/Changes-in-between-stable-versions)

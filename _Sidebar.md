@@ -5,6 +5,7 @@
 ###### [`area.py` documentation](https://github.com/TheTechRobo/python-text-calculator/wiki/Documentation-for-area.py)
 ###### [Having problems?](https://github.com/TheTechRobo/python-text-calculator/wiki/Troubleshooting)
 ## Announcements
+###### [OMG features!](https://github.com/TheTechRobo/python-text-calculator/wiki/v.0.5-omega.1-has-been-released!)
 ###### [0.4-omega released](https://github.com/TheTechRobo/python-text-calculator/wiki/0.4-omega-released!!)
 ###### [Updates, updates, updates](https://github.com/TheTechRobo/python-text-calculator/wiki/0.4-omega.3-&&-0.3.2-released!)
 ## Other

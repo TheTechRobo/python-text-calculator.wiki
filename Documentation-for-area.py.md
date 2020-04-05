@@ -1,3 +1,7 @@
+**The only reason this is not archived is because it is still useful for people who only use `area.py`.
+However, it is outdated. Please edit it to be up-to-date by reading the latest version of `area.py`
+Thanks a bunch!**
+
 **DISCLAIMER**: The area calculator is not 100% accurate.
 We provide NO WARRANTY for any mistakes made due to this software.
 Further info is in the LICENSE.md file.

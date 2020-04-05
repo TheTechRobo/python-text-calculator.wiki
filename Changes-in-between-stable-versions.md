@@ -13,3 +13,5 @@ Here they are:
     - Interactivity on `area.py`
     - Minor changes
     - Better code practice
+    - Better security (runpy instead of exec)
+    - bump version (many times!)

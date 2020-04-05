@@ -2,7 +2,7 @@
 We provide NO WARRANTY for any mistakes made due to this software.
 Further info is in the LICENSE.md file.
 
-### NOTE: This is no longer applicable unless you only want to download `area.py` or an older version. If you download the 0.5-omega.1 release or later, you can just type #, and then it will redirect you. (This is untested, however.)
+### NOTE: This is no longer applicable unless you only want to download `area.py` or an older version. If you download the 0.5-stable release or later, you can just type `#`, and then it will redirect you. (In 0.5-omega and earlier it does not work.)
 
 `area.py` is currently not too user-friendly.
 

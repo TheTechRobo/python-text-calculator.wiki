@@ -8,3 +8,6 @@ Archived pages will not be updated any further, and therefore have very many ina
 
 # So why are they helpful?
 They would be useful for exploration purposes, and also if you download an older version of Palc.
+
+# Can I still edit them?
+Yes, but it's not recommended as some of the archived pages point out obvious things, or features in older versions. Therefore your edit would probably be a waste.

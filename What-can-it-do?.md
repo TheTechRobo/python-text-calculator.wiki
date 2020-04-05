@@ -1,3 +1,5 @@
+**NOTICE:** This page is archived and will not receive future updates
+
 There are a lot of functions with it.
 
 Palc is suitable for:

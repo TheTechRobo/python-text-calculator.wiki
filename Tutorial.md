@@ -1,6 +1,6 @@
-**NOTICE:** This page is archived and will not receive future updates. 
+**NOTICE:** This page is archived and will probably not receive future updates. 
 
-Find a command you want to use on the [command list](http://thetechrobo.byethost8.com/yourls/wcid)
+Find a command you want to use on the [command list (broken link)](http://thetechrobo.byethost8.com/yourls/wcid)
 
 Then, launch the program.
 

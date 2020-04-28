@@ -4,6 +4,8 @@ You may be wondering, the differences between each stable version. Because there
 
 Here they are:
 
+- v.0.5-stable -> v.0.6-stable
+    - There were no releases in between... so... just check the Releases page.
 - v.0.4.3-rev1 -> v.0.5-stable
     - Much smaller filesize! I put longer functions into func.py which is the new functions file.
     - Much easier to improve! A side effect of func.py is now I don't have to update two, or even three elif statements to modify commands.

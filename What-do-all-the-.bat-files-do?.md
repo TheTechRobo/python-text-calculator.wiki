@@ -1,4 +1,4 @@
-**NOTICE:** This page is archived and will not receive further updates
+**NOTICE:** This page is archived and will probably not receive further updates. For more information see the page "Infos on archived pages" in the sidebar.
 
 They start the different python files. 
 There are links to them in the main Python script (PyTxtCalc.py). 

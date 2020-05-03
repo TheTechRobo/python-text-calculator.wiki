@@ -71,4 +71,10 @@ Roots</summary>
 
 </details>
 
+<details open><summary>Logarithm</summary>
+
+    log
+
+</details>
+
 Obviously, there's more; see Releases page for infos :)

@@ -10,5 +10,5 @@ I was getting there! Anyway, to do it, all you have to do is get the source code
 
 But it's even easier if you just want to *update* the translations: just do File>Open and select the .po files you want to modify! Then modify and PR your changes.
 
-## THANK YOU SO MUCH FOR TRANSLATING PALC!!! :smiley14:
+## THANK YOU SO MUCH FOR TRANSLATING PALC!!!
 It means a WORLD to me.

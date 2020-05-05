@@ -1,6 +1,4 @@
-Thanks for your interest in Palc!
-
-Here are some other repos you may like:  
+Thanks for your interest in Palc! Here are some other repos you might like:  
 
 [BGLUGwatch](https://github.com/thetechrobo/bglugwatch-cleanslate) • [rocky-paper](https://github.com/TheTechRobo/rocky-paper) • [webbox](https://github.com/thetechrobo/webbox)
 

@@ -1,10 +1,10 @@
 # Palc Stuff
 ## Docmentation
-###### [Commands list](https://github.com/TheTechRobo/python-text-calculator/wiki/What-are-the-commands%3F)
-###### [`area.py` documentation](https://github.com/TheTechRobo/python-text-calculator/wiki/Documentation-for-area.py)
-###### [`volume.py` documentation](https://github.com/TheTechRobo/python-text-calculator/wiki/Documentation-for-volume.py)
-###### [Having problems?](https://github.com/TheTechRobo/python-text-calculator/wiki/Troubleshooting)
-###### [HowTo Translate](https://github.com/TheTechRobo/python-text-calculator/wiki/HowTo-Translate)
+### [HowTo Translate](https://github.com/TheTechRobo/python-text-calculator/wiki/HowTo-Translate)
+#### [Commands list](https://github.com/TheTechRobo/python-text-calculator/wiki/What-are-the-commands%3F)
+##### [`area.py` documentation](https://github.com/TheTechRobo/python-text-calculator/wiki/Documentation-for-area.py)
+##### [`volume.py` documentation](https://github.com/TheTechRobo/python-text-calculator/wiki/Documentation-for-volume.py)
+##### [Having problems?](https://github.com/TheTechRobo/python-text-calculator/wiki/Troubleshooting)
 ## Announcements
 ###### [OMFG Bilingual?!](https://github.com/TheTechRobo/python-text-calculator/wiki/Bilingual%3F!)
 ###### [OMG features v2!](https://github.com/TheTechRobo/python-text-calculator/wiki/Scientific-calculator%3F!)

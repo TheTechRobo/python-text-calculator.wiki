@@ -1,0 +1,12 @@
+You are probably wondering...
+
+"Yeah, sure, Ittussarom, it's great and all, but there's **more to the world than French and English**!"
+
+I know. So, that's why I am making this guide.
+
+
+## Ok, so how do I do it??
+I was getting there! Anyway, to do it, all you have to do is get the source code (including the `locales` directory) and install [Poedit](https://poedit.net). Then launch Poedit and choose **File>New from PO / POT file**. Find and choose the `locales/en/LC_MESSAGES/base.po` file. Then, choose the language and any other details it asks for, and translate away!
+
+## THANK YOU SO MUCH FOR TRANSLATING PALC!!!
+It means a WORLD to me.

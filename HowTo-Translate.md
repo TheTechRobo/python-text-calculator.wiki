@@ -1,8 +1,10 @@
 You are probably thinking...
 
-"Yeah, sure, Ittussarom, it's great and all, but there's **more to the world than French and English**!"
+"Yeah, sure, Ittussarom, it's great and all, but **there's more to the world than French and English**!"
 
-I know. So, that's why I am making this guide.
+REALLY?!?!?!
+
+Just kidding, I know. So, that's why I am making this guide.
 
 
 ## Ok, so how do I do it??

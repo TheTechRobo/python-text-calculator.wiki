@@ -6,6 +6,8 @@
 ##### [`volume.py` documentation](https://github.com/TheTechRobo/python-text-calculator/wiki/Documentation-for-volume.py)
 ##### [Having problems?](https://github.com/TheTechRobo/python-text-calculator/wiki/Troubleshooting)
 ## Announcements
+###### [Are you getting sick of all these updates?](https://github.com/TheTechRobo/python-text-calculator/wiki/More-features-AGAIN%3F!)
+<sub>You probably are. I'm so sorry.</sub>
 ###### [OMFG Bilingual?!](https://github.com/TheTechRobo/python-text-calculator/wiki/Bilingual%3F!)
 ###### [OMG features v2!](https://github.com/TheTechRobo/python-text-calculator/wiki/Scientific-calculator%3F!)
 ###### [Volume added](https://github.com/TheTechRobo/python-text-calculator/wiki/Volume-has-FINALLY-been-created!)

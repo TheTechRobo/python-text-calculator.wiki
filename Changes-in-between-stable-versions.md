@@ -1,6 +1,8 @@
 You may be wondering, the differences between each stable version. Because there are pre-releases, you typically must go through multiple releases to figure out, But not anymore!
 
->This is a FEED ARTICLE, and therefore may be very behind-the-times. Please help keep it to the latest version by editing this page. Thanks a bunch!
+>This is a FEED ARTICLE, and therefore may be very behind-the-times. Please help keep it to the latest version by editing this page. Thanks a bunch!  
+
+>__Unless anyone keeps editing this page, it is essentially discontinued.__ However, to help other users, it won't be archived — it is actually _encouraged_ to edit this page! Please keep it up to date for me — I need to focus on programming.
 
 Here they are:
 

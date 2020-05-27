@@ -1,4 +1,4 @@
-You may be wondering, the differences between each stable version. Because there are pre-releases, you typically must go through multiple releases to figure out, But not anymore!
+You may be wondering, the differences between each stable version. Because there are pre-releases, you typically must go through multiple releases to figure out, but not anymore!
 
 >This is a FEED ARTICLE, and therefore may be very behind-the-times. Please help keep it to the latest version by editing this page. Thanks a bunch!  
 

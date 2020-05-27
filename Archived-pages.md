@@ -1,4 +1,4 @@
-Typically you will not find archived pages. They are not in the default sidebar (you need to click Pages). But, they're there. 
+Typically you will not find archived pages. They are not in the default sidebar (you need open the Pages dropdown). But, they're there. 
 
 # Why are archived pages archived?
 Archived pages are archived because they are not relevant anymore, but they are there for historical purposes. For example, the page "What do all the batch files do?" has been archived because there are no longer any batch files.  

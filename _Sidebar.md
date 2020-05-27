@@ -1,6 +1,7 @@
 # Palc Stuff
 ## Docmentation
 ### [HowTo Translate](https://github.com/TheTechRobo/python-text-calculator/wiki/HowTo-Translate)
+#### [My Daily Driver](https://elivecd.org)
 #### [Commands list](https://github.com/TheTechRobo/python-text-calculator/wiki/What-are-the-commands%3F)
 ##### [`area.py` documentation](https://github.com/TheTechRobo/python-text-calculator/wiki/Documentation-for-area.py)
 ##### [`volume.py` documentation](https://github.com/TheTechRobo/python-text-calculator/wiki/Documentation-for-volume.py)
@@ -18,5 +19,6 @@
 ###### [Updates, updates, updates](https://github.com/TheTechRobo/python-text-calculator/wiki/0.4-omega.3-&&-0.3.2-released!)
 ###### [0.4-omega released](https://github.com/TheTechRobo/python-text-calculator/wiki/0.4-omega-released!!)
 ## Other
+###### [My Daily Driver](https://elivecd.org)
 ###### [Changes in between stable versions](https://github.com/TheTechRobo/python-text-calculator/wiki/Changes-in-between-stable-versions)
 ###### [Infos on archived pages](https://github.com/TheTechRobo/python-text-calculator/wiki/Archived-pages)

@@ -4,7 +4,7 @@ Make sure that you check all of this.
 
 - Did you type the command correctly? Are you using the wrong command?
 - Is there an error message? If so, read it, and [ask for support](https://github.com/thetechrobo/support) (or, of course, fix it and create a PR).
-  - If there is no error message, chances are that if you are using v.0.9-stable or later, or the latest commit on the `master` branch, check the file `palc.log`. you will have to go to the bottom to find the data.
+  - If there is no error message, chances are that if you are using v.0.9-stable or later, or the latest commit on the `master` branch, it was logged in the file `palc.log`. You will have to go to the bottom of the file to find the message, and the format is something like this: `CRITICAL @ 08/06/2020 10:01:14 Could Not Access basicfunc.py (No module named 'basicfunc'). Logged on line 51 in function <module>, file palc.py.`.
 - Are you on a prerelease? Are there any known bugs?
 - Can you figure out what the problem is? If so, fork the repository, fix the problem, and fire up a PR.
 - Is the download corrupt? Did you change the file?

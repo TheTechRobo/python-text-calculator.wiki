@@ -28,8 +28,8 @@ Addition</summary>
 Subtraction</summary>
 
     -
-    min
-    sub
+    minus
+    subtraction
 
 </details><details open><summary>
 Square</summary>
@@ -62,7 +62,8 @@ Volume</summary>
 </details><details open><summary>
 Exponents</summary>
 
-    ex
+    exponent
+    power
 
 </details><details open><summary>
 Roots</summary>
@@ -74,6 +75,27 @@ Roots</summary>
 <details open><summary>Logarithm</summary>
 
     log
+
+</details><details open><summary>Fibonacci</summary>
+
+    fib
+
+</details><details open><summary>Memory</summary>
+
+    memory
+
+</details><details open><summary>Calculate percentage</summary>
+
+    percent
+
+</details><details open><summary>Interest calculator</summary>
+
+    interest
+
+</details><details open><summary>Conversion calculator</summary>
+
+    convert
+    conversion
 
 </details>
 

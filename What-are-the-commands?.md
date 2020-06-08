@@ -1,3 +1,6 @@
+(NOTE: These commands let you have longer versions, as long as they have the original command.  
+E.g. the command `div` lets you also type `divy` or `divide` or something. `sq` lets you type `square` or `calculate square` or something. As long as the original string is inside, it will work. (**EXCEPTION:** x cannot be longified because that would ruin the rest of the commands))
+
 Here are the commands:
 
 <details open><summary>Multiplication (pick one)</summary>
@@ -28,8 +31,8 @@ Addition</summary>
 Subtraction</summary>
 
     -
-    minus
-    subtraction
+    min
+    sub
 
 </details><details open><summary>
 Square</summary>
@@ -53,6 +56,7 @@ Area</summary>
 
     ar
     #
+    area
 
 </details><details open><summary>
 Volume</summary>

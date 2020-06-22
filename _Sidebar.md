@@ -7,15 +7,16 @@
 ##### [`volume.py` documentation](https://github.com/TheTechRobo/python-text-calculator/wiki/Documentation-for-volume.py)
 ##### [Having problems?](https://github.com/TheTechRobo/python-text-calculator/wiki/Troubleshooting)
 ## Announcements
+###### [First contributor!](https://github.com/TheTechRobo/python-text-calculator/wiki/First-contributor%3F!)
 ###### [v.0.9-stable announcement and excitement](https://github.com/TheTechRobo/python-text-calculator/wiki/v.0.9-stable-is-OUT-THERE,-and-palc-is-BETTER-THAN-EVER!)
 ###### [Creeping up on v.0.9-stable](https://github.com/TheTechRobo/python-text-calculator/wiki/Logging-is-BETTER!)
 ###### [It will _never_ end...](https://github.com/TheTechRobo/python-text-calculator/wiki/STUFF-HAS-BEEN-ADDED)
 ###### [When will it all end?!](https://github.com/TheTechRobo/python-text-calculator/wiki/v.0.8-stable-is-here%3F!)
 ###### [Let me buy a ticket to the MORE FEATURE TRAIN!](https://github.com/TheTechRobo/python-text-calculator/wiki/Oh-my-gosh,-it's-the-MORE-FEATURE-TRAIN!)
-###### [Are you getting sick of all these updates?](https://github.com/TheTechRobo/python-text-calculator/wiki/More-features-AGAIN%3F!)
-<sub>You probably are. I'm so sorry.</sub>
 <details><summary>Show more...</summary>
 
+###### [Are you getting sick of all these updates?](https://github.com/TheTechRobo/python-text-calculator/wiki/More-features-AGAIN%3F!) 
+<sub>You probably are. I'm so sorry.</sub>
 ###### [OMFG Bilingual?!](https://github.com/TheTechRobo/python-text-calculator/wiki/Bilingual%3F!)
 ###### [OMG features v2!](https://github.com/TheTechRobo/python-text-calculator/wiki/Scientific-calculator%3F!)
 ###### [Volume added](https://github.com/TheTechRobo/python-text-calculator/wiki/Volume-has-FINALLY-been-created!)

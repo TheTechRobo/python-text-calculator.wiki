@@ -1,10 +1,10 @@
 Welcome to the Palc wiki!
 
 
-This is where you find the three D's — documentation, details, and dumb stuff.
+This is where you find D<sup>3</sup> — **D**ocumentation, **D**etails, and **D**umb stuff.
 
 <details><summary>Curiosity killed the cat.</summary>
-Jeez Louise, you're risking it?</details>
+Jeez Louise, you're risking it? <sub>yes lame joke i get it</sub></details>
 
 __Progress on finishing Palc (coding everything I want to put in) (approx.):__
 

@@ -1,4 +1,5 @@
 # PLEASE DON'T TRANSLATE UNTIL MATHMOD IS MERGED, OR ELSE YOUR TRANSLATIONS WILL BE OUTDATED ONCE MATHMOD IS RELEASED
+# All pull requests editing the translations will be ignored.
 
 You are probably thinking...
 

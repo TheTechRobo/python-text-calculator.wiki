@@ -1,16 +1,8 @@
-**The only reason this is not archived is because it is still useful for people who only use `area.py`.**
-
 **DISCLAIMER**: The area calculator is not 100% accurate.
 We provide NO WARRANTY for any mistakes made due to this software.
-Further info is in the LICENSE.md file.
+Further info is in the LICENSE file.
 
-### NOTE: This is no longer applicable unless you only want to download `area.py` or an older version of Palc. If you download the 0.5-stable release or later, you can just type `#`, and then it will redirect you. (In 0.5-omega and earlier it does not work.)
-
-`area.py` is currently not too user-friendly.
-
-While I work on making it interactive (only on my local machine), here is the documentation.
-
-This page will stay on the wiki even after it is made interactive, for archival purposes.
+### I suggest if you aren't developing a program using Mathmod, just boot up Palc and use the interactive mode. It's much better than what you're trying to do here.
 
 ## Equilateral triangle
 Syntax: `area_equilateral_triangle(<side_of_triangle>)`, replacing <side_of_triangle> with the length of the side of the triangle.

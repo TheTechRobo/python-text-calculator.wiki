@@ -1,0 +1,2 @@
+# For a GUI
+So you essentially have a String Variable, and every time you click a button it runs varname = varname + "number", then when User presses an Operator Button it converts it to a float and so on

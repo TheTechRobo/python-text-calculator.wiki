@@ -7,6 +7,7 @@
 ##### [`volume.py` documentation](https://github.com/TheTechRobo/python-text-calculator/wiki/Documentation-for-volume.py)
 ##### [Having problems?](https://github.com/TheTechRobo/python-text-calculator/wiki/Troubleshooting)
 ## Announcements
+###### [IMPORTANT: `area.py` syntax has changed!](https://github.com/TheTechRobo/python-text-calculator/wiki/%60area.py%60-syntax-has-changed!)
 ###### [Mathmod?! WTF is that?!](https://github.com/TheTechRobo/python-text-calculator/wiki/Much-easier-to-copypaste!)
 ###### [First contributor!](https://github.com/TheTechRobo/python-text-calculator/wiki/First-contributor%3F!)
 ###### [v.0.9-stable announcement and excitement](https://github.com/TheTechRobo/python-text-calculator/wiki/v.0.9-stable-is-OUT-THERE,-and-palc-is-BETTER-THAN-EVER!)

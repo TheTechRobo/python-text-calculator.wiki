@@ -32,3 +32,4 @@
 ###### [My Daily Driver](https://elivecd.org)
 ###### [Changes in between stable versions](https://github.com/TheTechRobo/python-text-calculator/wiki/Changes-in-between-stable-versions)
 ###### [Infos on archived pages](https://github.com/TheTechRobo/python-text-calculator/wiki/Archived-pages)
+###### [Ideas](https://github.com/TheTechRobo/python-text-calculator/wiki/IDEAS)

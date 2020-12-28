@@ -1,4 +1,4 @@
-### This is ONLY USEFUL if you only download `volume.py` OR you download a release before v.0.6-stable. Else, just type `#` into the interpreter.
+### I suggest if you aren't developing a program using Mathmod, just boot up Palc and use the interactive mode. It's much better than what you're trying to do here.
 
 **DISCLAIMER**: This calculator is not perfect. So don't stop using the project JUST BECAUSE it was off by 0.1 or something. Also, you can't sue us or anything. See `LICENSE` for more details.
 

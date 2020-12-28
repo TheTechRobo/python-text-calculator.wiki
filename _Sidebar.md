@@ -1,5 +1,5 @@
 # Palc Stuff
-## Docmentation
+## Documentation
 ### [HowTo Translate](https://github.com/TheTechRobo/python-text-calculator/wiki/HowTo-Translate)
 #### [My Daily Driver](https://elivecd.org)
 #### [Commands list](https://github.com/TheTechRobo/python-text-calculator/wiki/What-are-the-commands%3F)

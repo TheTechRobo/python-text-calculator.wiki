@@ -9,4 +9,4 @@ Make sure that you check all of this.
 - [ ] Are you on a prerelease? Are there any known bugs?
 - [ ] Is the download corrupt? Did you change the file?
 
-If, after all this, you still can't figure it out, [ask for support here](https://github.com/thetechrobo/support). (Do not file an issue for bugs until they are known bugs.)
+If, after all this, you still can't figure it out, leave an Issue for Palc. It used to be that I pointed people to my support repo, but now I'm not worried about too much clutter of issues - it doesn't matter and it makes me feel more important :P

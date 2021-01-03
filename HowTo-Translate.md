@@ -1,6 +1,3 @@
-# PLEASE DON'T TRANSLATE UNTIL MATHMOD IS MERGED, OR ELSE YOUR TRANSLATIONS WILL BE OUTDATED ONCE MATHMOD IS RELEASED
-# All pull requests editing the translations will be ignored.
-
 You are probably thinking...
 
 "Yeah, sure, Ittussarom, it's great and all, but **there's more to the world than French and English**!"

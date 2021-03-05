@@ -8,4 +8,4 @@ Jeez Louise, you're risking it? <sub>yes lame joke i get it</sub></details>
 
 __Progress on finishing Palc (coding everything I want to put in) (approx.):__
 
-![25%](https://progress-bar.dev/25)
+![48%](https://progress-bar.dev/48)

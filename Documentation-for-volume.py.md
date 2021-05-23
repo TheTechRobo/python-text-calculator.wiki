@@ -1,3 +1,5 @@
+## This article will be made outdated by the rewrite. You can help Palc by editing it.
+
 ### I suggest if you aren't developing a program using Mathmod, just boot up Palc and use the interactive mode. It's much better than what you're trying to do here.
 
 **DISCLAIMER**: This calculator is not perfect. So don't stop using the project JUST BECAUSE it was off by 0.1 or something. Also, you can't sue us or anything. See `LICENSE` for more details.

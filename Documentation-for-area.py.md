@@ -1,3 +1,5 @@
+# This article will be rendered outdated by the rewrite. You can help Palc by editing it.
+
 **DISCLAIMER**: The area calculator is not 100% accurate.
 We provide NO WARRANTY for any mistakes made due to this software.
 Further info is in the LICENSE file.

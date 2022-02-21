@@ -5,6 +5,8 @@ Archived pages are archived because they are not relevant anymore, but they are 
 
 They could also be archived because they were pointless, like the tutorial page (anyone with a question mark key can find help inside the program).
 
+Many archived pages have later been deleted.
+
 # What does it mean?
 Archived pages will not be updated any further, and therefore probably have very many inaccuracies. For example, the page I mentioned earlier ("What do all the batch files do?") talks about how it's compatible with DOS. There is no python 3.x for DOS, and it also says that Python 2.x works. This is inaccurate, as Python 2.x would need me to import `__future__/print_function` (which I don't) and the `input()` function would need to be `raw_input()`.
 
